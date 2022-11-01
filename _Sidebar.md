@@ -1,6 +1,6 @@
 ## Concept
-* [Ideas] (https://github.com/Whtneyas/tech-track--22-23/wiki/concept)
-* [Research] (https://github.com/Whtneyas/tech-track--22-23/wiki/story)
+* [Ideas] (https://github.com/Whtneyas/tech-track--22-23/wiki/Ideas)
+* [Research] (https://github.com/Whtneyas/tech-track--22-23/wiki/Research)
 
 ## Notes 
    [week1] (https://github.com/Whtneyas/tech-track--22-23/wiki/week1)
