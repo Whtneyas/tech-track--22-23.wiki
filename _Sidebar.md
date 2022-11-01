@@ -1,5 +1,5 @@
 ## Concept
-* [Ideas] (https://github.com/Whtneyas/tech-track--22-23.wiki.git)
+* [Ideas] (https://github.com/Whtneyas/tech-track--22-23/wiki/Ideas)
 * [Research] (https://github.com/Whtneyas/tech-track--22-23/wiki/Research)
 
 ## Notes 
