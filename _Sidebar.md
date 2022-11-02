@@ -10,7 +10,8 @@
   * [week5](https://github.com/Whtneyas/tech-track--22-23/wiki/week5)
   * [week6](https://github.com/Whtneyas/tech-track--22-23/wiki/week6)
 
-## **Exercises**
+## **Lecturers**
+ - Cas Data engineer 
 
 ## **Sources** 
 https://www.allesupermarkten.com/kaart/
