@@ -11,13 +11,18 @@ Ik ging eerst opzoek naar onderwerpen die ik leuk zou vinden om daarmee verder t
  
 ## Gekozen onderwerp - Shoppen. 
   
+##Ideeen
 
-## Het idee
+## Winkel vinden op basis van wat je opzoek bent.
    Het idee is om buitenlanders die in amsterdam wonen helpen met het kiezen van een winkel. Bijvoorbeeld als ze opzoek zijn naar een kleding 
    winkel , skincare winkel, supermarkten, dit kunnen ze doen door te filteren . Ik weet nog niet hoe ik het zou visualiseren. Ik had een idee om
    eerst in een vorm van een kaart te maken zoals de voorbeeld hieronder. 
    
-  <img width="818" alt="image" src="https://user-images.githubusercontent.com/90154152/199471634-80a49cbf-9829-4a12-a955-6f04c5e30d6e.png">
+## Disney Character Success
+   [Meeste](https://www.kaggle.com/datasets/thedevastator/disney-character-success-a-comprehensive-analysi)
+
+## Netflix movies and tv shows 
+
  
  
  
