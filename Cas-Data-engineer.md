@@ -52,7 +52,7 @@ Machine learning comes in different forms . They come in supervised, unsuroervis
 - Operational KPI’s : 
 - Measurement KPI’s :
 
-Randstad tech stack 
+### Randstad tech stack 
 - Cloud
 - Integaration tools
 - Dta warehouse
