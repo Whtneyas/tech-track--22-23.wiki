@@ -1,1 +1,0 @@
-Lecture by Cas a data engineer from dept - 2 November 2022
