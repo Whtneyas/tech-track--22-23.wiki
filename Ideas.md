@@ -7,7 +7,7 @@ Ik ging eerst opzoek naar onderwerpen die ik leuk zou vinden om daarmee verder t
  - 😶‍🌫️ Skin care 
  - 🎵 Muziek 
  - 🎥 Filmpjes /Kdrama of iets anders 
- - 🛍️ Shoppen
+ - 🛍️ Shoppen /online shoppen 
  
 ##Dataset 
 
