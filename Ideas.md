@@ -9,19 +9,18 @@ Ik ging eerst opzoek naar onderwerpen die ik leuk zou vinden om daarmee verder t
  - 🎥 Filmpjes /Kdrama of iets anders 
  - 🛍️ Shoppen /online shoppen : Als ik hiermee verder wil werken zou ik mijn eigen dataset maken
  
-## Gekozen onderwerp - Shoppen. 
-  
-##Ideeen
 
-## Winkel vinden op basis van wat je opzoek bent.
+## Ideeen
+
+** Winkel vinden op basis van wat je opzoek bent.**
    Het idee is om buitenlanders die in amsterdam wonen helpen met het kiezen van een winkel. Bijvoorbeeld als ze opzoek zijn naar een kleding 
    winkel , skincare winkel, supermarkten, dit kunnen ze doen door te filteren . Ik weet nog niet hoe ik het zou visualiseren. Ik had een idee om
    eerst in een vorm van een kaart te maken zoals de voorbeeld hieronder. 
-   
-## Disney Character Success
+
+ **Disney Character Success**
    [Meeste](https://www.kaggle.com/datasets/thedevastator/disney-character-success-a-comprehensive-analysi)
 
-## Netflix movies and tv shows 
+** Netflix movies and tv shows **
 
  
  
