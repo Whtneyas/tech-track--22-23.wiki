@@ -3,6 +3,13 @@
 
 ## Brainstormen 
 Ik ging eerst opzoek naar onderwerpen die ik leuk zou vinden om daarmee verder te gaan werken
- - Effect van het coronavirus op Nederland 
- - 
+ -😷  Effect van het coronavirus op Nederland 
+ -😶‍🌫️ Skin care 
+ -🎵 Muziek 
+ -🎥 Filmpjes /Kdrama of iets anders 
+ -🛍️ Shoppen
+ 
+##Dataset 
+
+
 
