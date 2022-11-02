@@ -4,13 +4,13 @@
 
 
 ### **Overall roadmap** 
-
 - Sales teams go to work
 - Data discovery
 - Project and setup roadmap
 - Avengers Assemble 
 - Project start 
 - Iterative sprint
+
 
 ### **Languages used by dept for data** 
 - Python
@@ -21,11 +21,11 @@
 - Terraform - templating taal voor automatic cloud
 - Js = Data optimatie voor de website
 
+
 ### Elt 
 Elt stands for Extract transform load. Elt is an integration method where you retrievee data from a source (api,ftp,) Load it in a data lake or data warehouse and transform it in something meaninful
 
 ### Software for Elt 
-
 - Fivetran: Deals with data extraction workflows 
 - Advertify : Solves marketiing solutions.
 - Beam :  Is a framework written in java 
