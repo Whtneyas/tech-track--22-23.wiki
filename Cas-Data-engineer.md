@@ -22,16 +22,14 @@
 - Js = Data optimatie voor de website
 
 Elt 
-
-is an integration method where you retrievee data from a source (api,ftp,) Load it in a data lake or data warehouse and transform it in something meaninful
+Elt stands for Extract transform load. Elt is an integration method where you retrievee data from a source (api,ftp,) Load it in a data lake or data warehouse and transform it in something meaninful
 
 Software for Elt 
-Elt stands for Extract transform load.
-- fivetran
-- advertify
-- beam : Framework geschreven in java
-- Airflow : Management tool . Bouwt data pipelines
 
+- Fivetran: Deals with data extraction workflows 
+- Advertify : Solves marketiing solutions.
+- Beam :  Is a framework written in java 
+- Airflow : Airflow is a management tool 
 **Dataware house /data lake **
 Purpose of dataware house is to organise data in a company. Data warehouse are paltforms optimised for ingesting, transforming and exporting (large) datasets 
 
@@ -62,10 +60,11 @@ Randstad tech stack
 - ML
 - Project management
 
-Cases 
+ 
 
-Conversion intent 
-
+**Conversion intent **
+One of the cases of dept is conversion intent.
+ Conversion intent : 
 - uses google analytics data to trains an algorithm
 - Supervised algorithm trains on web sessions
 - The algorithm puts users in three buckets
