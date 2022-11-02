@@ -11,7 +11,7 @@
   * [week6](https://github.com/Whtneyas/tech-track--22-23/wiki/week6)
 
 ## **Lecturers**
- *[Cas Data engineer](https://github.com/Whtneyas/tech-track--22-23/wiki/Cas Data engineer)
+ * [Cas Data engineer](https://github.com/Whtneyas/tech-track--22-23/wiki/Cas Data engineer)
 
 ## **Sources** 
 https://www.allesupermarkten.com/kaart/
