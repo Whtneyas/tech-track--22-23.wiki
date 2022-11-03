@@ -18,9 +18,9 @@ Ik ging eerst opzoek naar onderwerpen die ik leuk zou vinden om daarmee verder t
    eerst in een vorm van een kaart te maken zoals de voorbeeld hieronder. 
 
  **Disney Character Success**
-   [Meeste](https://www.kaggle.com/datasets/thedevastator/disney-character-success-a-comprehensive-analysi)
+  [Meeste](https://www.kaggle.com/datasets/thedevastator/disney-character-success-a-comprehensive-analysi)
 
-**Movies**
+**Disney Movies**
 https://www.kaggle.com/datasets/narayan63/most-popular-movies-dataset
 
  
