@@ -26,7 +26,7 @@
 - Terraform 
 - Js
 
-###**Elt **
+### **Elt**
 Elt stands for **Extract transform load**. Elt is an integration method where you retrievee data from a source (api,ftp,) Load it in a data lake or data warehouse and transform it in something meaninful
 
 **Software for Elt**
@@ -35,10 +35,11 @@ Elt stands for **Extract transform load**. Elt is an integration method where yo
 - Beam :  Is a framework written in java 
 - Airflow : Airflow is a management tool 
 
-###**Dataware house /data lake**
+### **Dataware house /data lake**
 Purpose of dataware house is to organise data in a company. Data warehouse are paltforms optimised for ingesting, transforming and exporting (large) datasets 
 
 **Data lake** 
+
   Data lake contains the data in its raw format and stores it into instructured 
 
   
@@ -47,7 +48,8 @@ Purpose of dataware house is to organise data in a company. Data warehouse are p
 - Aws Redshift
 - snowflake
 
-###**Machine learining**
+### **Machine learning**
+
 Machine learning comes in different forms . They come in supervised, unsuroervised or reinforced 
 
 **Business Intelligence**
