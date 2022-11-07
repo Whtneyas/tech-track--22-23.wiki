@@ -1,6 +1,7 @@
 ## Concept
 * [Ideas](https://github.com/Whtneyas/tech-track--22-23/wiki/Ideas)
 * [Research](https://github.com/Whtneyas/tech-track--22-23/wiki/Research)
+* [Inspirations](https://github.com/Whtneyas/tech-track--22-23/wiki/Inspirations)
 
 ## Notes 
   * [SVG](https://github.com/Whtneyas/tech-track--22-23/wiki/What-is-svg?)
