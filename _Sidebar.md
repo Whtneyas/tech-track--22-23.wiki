@@ -9,8 +9,9 @@
   * [Frameworks](https://github.com/Whtneyas/tech-track--22-23/wiki/frameworks)
   * [Data Visualisation with D3](https://github.com/Whtneyas/tech-track--22-23/wiki/Data-visualisation-with-D3)
 
-## **Lecturers**
+## **Guest Speakers**
  * [Cas Data engineer](https://github.com/Whtneyas/tech-track--22-23/wiki/Cas-Data-engineer)
+ * [Wim ](https://github.com/Whtneyas/tech-track--22-23/wiki/Cas-Data-engineer)
 
 ## **Sources** 
 https://www.allesupermarkten.com/kaart/
