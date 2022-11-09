@@ -8,6 +8,7 @@
   * [SVG](https://github.com/Whtneyas/tech-track--22-23/wiki/What-is-svg?)
   * [Frameworks](https://github.com/Whtneyas/tech-track--22-23/wiki/frameworks)
   * [Data Visualisation with D3](https://github.com/Whtneyas/tech-track--22-23/wiki/Data-visualisation-with-D3)
+  * [Scales](https://github.com/Whtneyas/tech-track--22-23/wiki/Scales)
 
 ## **Guest Speakers**
  * [Cas Data engineer](https://github.com/Whtneyas/tech-track--22-23/wiki/Cas-Data-engineer)
