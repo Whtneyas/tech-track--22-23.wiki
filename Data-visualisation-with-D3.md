@@ -78,6 +78,10 @@ Example
 
 selection .attr("class", "conatainer"
 
+### Adding height to a bar chart 
+
+ `.style("height", (d) => (d + "px"))`
+
 
 
 
