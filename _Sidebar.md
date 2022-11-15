@@ -10,6 +10,7 @@
   * [Data Visualisation with D3](https://github.com/Whtneyas/tech-track--22-23/wiki/Data-visualisation-with-D3)
   * [Scales](https://github.com/Whtneyas/tech-track--22-23/wiki/Scales)
   * [Gsap](https://github.com/Whtneyas/tech-track--22-23/wiki/GSAP)  
+  * [Scroll snap](https://github.com/Whtneyas/tech-track--22-23/wiki/Scroll-snap)
 
 ## **Guest Speakers**
  * [Cas Data engineer](https://github.com/Whtneyas/tech-track--22-23/wiki/Cas-Data-engineer)
