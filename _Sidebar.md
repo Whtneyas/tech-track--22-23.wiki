@@ -1,5 +1,5 @@
 ## Concept
-* [Ideas](https://github.com/Whtneyas/tech-track--22-23/wiki/Ideas-%F0%9F%92%A1#het-project)
+* [Ideas:ideas](https://github.com/Whtneyas/tech-track--22-23/wiki/Ideas-%F0%9F%92%A1#het-project)
 * [Inspirations](https://github.com/Whtneyas/tech-track--22-23/wiki/Inspirations)
 * [Design&Styling](https://github.com/Whtneyas/tech-track--22-23/wiki/Design&Styling)
 
