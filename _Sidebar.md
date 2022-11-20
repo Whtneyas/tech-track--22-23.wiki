@@ -14,7 +14,7 @@
 ## **Guest Speakers**
  * [Cas Data engineer](https://github.com/Whtneyas/tech-track--22-23/wiki/Cas-Data-engineer)
  * [Wimer Hazenberg](https://github.com/Whtneyas/tech-track--22-23/wiki/Wimer-Hazenberg----Clarify)
- * [Roos Verkade]()
+ * [Roos Verkade](https://github.com/Whtneyas/tech-track--22-23/wiki/Roos-Verkade)
  
 
 ## **Sources** 
