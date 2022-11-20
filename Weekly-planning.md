@@ -37,7 +37,7 @@ We also touched on the interactive part of D3 by learning the enter, update and 
 
 In this week we had a quick recap of keyframes in Css and also had a look at a few examples. We were also introduced to a new topic called Gsap which helps in creating your own animations. I took a look at the examples made with gsap and how they were made. 
 
-I also learnt about snap scroll and watched a 49minutes of Adam Argyle on scroll snap. He took me through on how to use scroll snap. Scroll snap is useful for navigating through a website . I made notes of what I learnt in my wiki. We also had a guest speaker 
+I also learnt about snap scroll and watched a 49minutes of Adam Argyle on scroll snap. He took me through on how to use scroll snap. Scroll snap is useful for navigating through a website . I made notes of what I learnt in my wiki. We also had a guest speaker Roos Verkade from Nos who talked about their project Flitser. I dived deeper into css to learn more properties of css and on friday we had a review session with the lecturers. I was finding it difficult to make a bubblechart with d3 so my lecturere vincent introduced me to force layout js which helps in creating bubblechart. 
 
 
 
