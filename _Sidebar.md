@@ -17,7 +17,7 @@
  * [Roos Verkade](https://github.com/Whtneyas/tech-track--22-23/wiki/Roos-Verkade)
 
 ## Planning 
- *
+ *  [Weekly planning](https://github.com/Whtneyas/tech-track--22-23/wiki/Weekly-planning)
  
 
 ## **Sources** 
