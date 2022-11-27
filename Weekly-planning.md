@@ -39,6 +39,14 @@ In this week we had a quick recap of keyframes in Css and also had a look at a f
 
 I also learnt about snap scroll and watched a 49minutes of Adam Argyle on scroll snap. He took me through on how to use scroll snap. Scroll snap is useful for navigating through a website . I made notes of what I learnt in my wiki. We also had a guest speaker Roos Verkade from Nos who talked about their project Flitser. I dived deeper into css to learn more properties of css and on friday we had a review session with the lecturers. I was finding it difficult to make a bubblechart with d3 so my lecturere vincent introduced me to force layout js which helps in creating bubblechart. 
 
+***
+WEEK 5 
+In week 5 Vincent gave a lecturen on geospatial and temporal data. We were taught how to handle Geojson and work with d3 time and date object in Javascript. Mijn concept had nothing to with these things so I couldn’t implement it in my project. After the presentation about geospatial and temporal data, the lecturers went round to help students who were stuck or had questions . Laura helped me with displaying a specific data I wanted to display in my code. 
+On Tuesday I continued with my project. I was trying to fix the layout of my bubble chart. It seems to have a lot space around every bubble and that was not what I planned to do .I tried looking at similar examples on the internet but still to no avail. I wasn’t present on Wednesday so couldn’t ask for help from any of the lectures.
+On Thursday I continued working on my project. I added a little animation to my work to make it more lively.  On Friday we had a lecture on how to document our wiki and also got a lecture on how to deploy our website using modern system such as Netifly and Vercel 
+
+
+
 
 
 
