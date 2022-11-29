@@ -12,6 +12,7 @@
   * [Scroll snap](https://github.com/Whtneyas/tech-track--22-23/wiki/Scroll-snap)
 
 ## **Changes**
+[From timeline to genre ](https://github.com/Whtneyas/tech-track--22-23/wiki/From-timeline-to-genre)
 
 
 ## **Guest Speakers**
