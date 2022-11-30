@@ -48,7 +48,8 @@ On Thursday I continued working on my project. I added a little animation to my 
 
 
 
-
+### Week 6 
+ In this last week. I worked more independently 
 
 
 
