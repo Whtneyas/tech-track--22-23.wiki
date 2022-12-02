@@ -49,7 +49,17 @@ On Thursday I continued working on my project. I added a little animation to my 
 
 
 ### Week 6 
- In this last week. I worked more independently 
+In this last week. I worked more independently on my work. I could not make it on Monday because in wasn't feeling well .On Tuesday I continued my documentation in wiki. I had a few issues with my GitHub. 
+
+### Issues I came across this week
+* I couldn't push my code to GitHub because I had to fill in my username and password ✅ 
+* One of my js file couldn't save changes in the browser. ✅ 
+* Couldn't completely deploy my work ❎ 
+* Filter buttons only work in the console but doesn't appear in the browser. ✅ 
+* After deploying not all my wok was shown in the browser ❎ 
+
+Note : I could only fix issues with a green mark 😭 
+
 
 
 
